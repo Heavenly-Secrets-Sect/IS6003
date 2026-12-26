@@ -81,6 +81,8 @@ Mức cấu trúc càng cao thì càng dễ chuẩn hóa và tự động hóa t
 | **Liên phòng ban** | Plan-to-Produce, S&OP, R2R, H2R, Budget-to-Control, Quality, Master Data |
 | **Liên doanh nghiệp** | P2P, Source-to-Contract (nhà cung cấp); O2C, Return-to-Credit (khách hàng); Logistics (hãng vận chuyển) |
 
+Chi tiết về quy trình liên phòng ban ở [16](16-quy-trinh-lien-chuc-nang.md).
+
 ## 7. Theo mức tự động hóa
 
 Nên xét **từng bước** thay vì cả quy trình.
