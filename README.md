@@ -24,8 +24,9 @@ Repo dùng để học và lưu tài liệu môn này.
 | [`docs/14-bpms.md`](docs/14-bpms.md) | BPMS: kiến trúc, thực thi BPMN, kết hợp với ERP, sản phẩm và giấy phép, AI |
 | [`docs/15-phan-loai-quy-trinh.md`](docs/15-phan-loai-quy-trinh.md) | Danh mục 23 quy trình nghiệp vụ và 7 cách phân loại |
 | [`docs/16-quy-trinh-lien-chuc-nang.md`](docs/16-quy-trinh-lien-chuc-nang.md) | Quy trình liên chức năng: điểm bàn giao, silo, vai trò của ERP, cách quản lý |
+| [`docs/17-bpmn-nang-cao-va-mo-phong.md`](docs/17-bpmn-nang-cao-va-mo-phong.md) | Theo slide Bài 2: dữ liệu, quy trình con, sự kiện, từ văn bản đến sơ đồ, lập trình cấu trúc, mô phỏng |
 | [`notes/`](notes) | Ghi chú theo từng buổi học |
 | [`tools/mini_bpms.py`](tools/mini_bpms.py) | Engine BPMN thu nhỏ để học, chạy trực tiếp sơ đồ trong `diagrams/` |
 | [`diagrams/`](diagrams) | File `.bpmn` sửa được và ảnh `.svg`, sinh từ `tools/bpmn_gen.py` |
 
-Bắt đầu từ lộ trình 09, rồi đọc theo thứ tự 01 → 06; đọc 10–16 cùng với 03 và 04. Các tài liệu 02–06, 10 và 16 có câu hỏi tự ôn ở cuối.
+Bắt đầu từ lộ trình 09, rồi đọc theo thứ tự 01 → 06; đọc 10–17 cùng với 03 và 04. Các tài liệu 02–06, 10 và 16 có câu hỏi tự ôn ở cuối.

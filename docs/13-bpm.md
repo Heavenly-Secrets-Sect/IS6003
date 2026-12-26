@@ -130,7 +130,7 @@ Với mô hình đơn giản nhất (M/M/1: một người xử lý, việc đ�
 | 90% | 100 phút |
 | 95% | 200 phút |
 
-Từ 80% lên 95%, thời gian tăng **gấp bốn** dù tốc độ làm không đổi. Dùng nhân sự hết công suất thường làm quy trình chậm đi. Khi quy trình phức tạp hơn, dùng **mô phỏng**.
+Từ 80% lên 95%, thời gian tăng **gấp bốn** dù tốc độ làm không đổi. Dùng nhân sự hết công suất thường làm quy trình chậm đi. Khi quy trình phức tạp hơn, dùng **mô phỏng** ([17, mục 6](17-bpmn-nang-cao-va-mo-phong.md#6-mô-phỏng-quy-trình)).
 
 ## 5. Từ to-be đến thực tế
 

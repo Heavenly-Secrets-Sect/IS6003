@@ -36,14 +36,16 @@ flowchart LR
   subgraph S[Bán hàng]
     A[Nhận đơn hàng]
   end
-  subgraph K[Kế toán]
+  subgraph K["Kế toán (tín dụng)"]
     B{Đạt hạn mức tín dụng?}
-    E[Xuất hóa đơn]
-    F[Thu tiền]
   end
   subgraph W[Kho]
     C[Lấy hàng, đóng gói]
     D[Xuất kho, giao hàng]
+  end
+  subgraph H["Kế toán (công nợ)"]
+    E[Xuất hóa đơn]
+    F[Thu tiền]
   end
   X[Giữ đơn, báo khách]
   A --> B

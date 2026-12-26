@@ -1,6 +1,6 @@
 # BPMN: ký hiệu, mẫu luồng và sơ đồ mẫu
 
-**BPMN** (Business Process Model and Notation) là chuẩn ký hiệu để vẽ quy trình nghiệp vụ, do tổ chức OMG quản lý; phiên bản 2.0 cũng là chuẩn ISO/IEC 19510. Kiến thức nền về quy trình ở [10](10-quy-trinh-doanh-nghiep.md); các loại sơ đồ khác và bản đặc tả ở [12](12-so-do-va-dac-ta-quy-trinh.md).
+**BPMN** (Business Process Model and Notation) là chuẩn ký hiệu để vẽ quy trình nghiệp vụ, do tổ chức OMG quản lý; phiên bản 2.0 cũng là chuẩn ISO/IEC 19510. Kiến thức nền về quy trình ở [10](10-quy-trinh-doanh-nghiep.md); các loại sơ đồ khác và bản đặc tả ở [12](12-so-do-va-dac-ta-quy-trinh.md); sự kiện, quy trình con, lập trình cấu trúc và mô phỏng ở [17](17-bpmn-nang-cao-va-mo-phong.md).
 
 **Mở và sửa sơ đồ:** tải file `.bpmn` trong [`diagrams/`](../diagrams) rồi kéo thả vào [demo.bpmn.io](https://demo.bpmn.io). Bấm vào ảnh để xem cỡ lớn.
 
