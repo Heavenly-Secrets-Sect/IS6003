@@ -1,4 +1,4 @@
-# IS6003
+# IS6003: Hoạch định nguồn lực doanh nghiệp nâng cao
 
 Lớp **IS6003.26.2.CH.01**, Trường ĐH Công nghệ Thông tin, ĐHQG-HCM.
 
