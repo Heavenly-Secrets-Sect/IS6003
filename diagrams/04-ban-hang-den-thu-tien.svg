@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 720" width="1920" height="720" font-family="Arial, Helvetica, sans-serif" role="img"><title>Bán hàng đến thu tiền (O2C)</title><defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M1,1 L9,5 L1,9 z" fill="#fff" stroke="#111"/></marker><marker id="c" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8"><circle cx="5" cy="5" r="3.5" fill="#fff" stroke="#111"/></marker></defs><rect width="1920" height="720" fill="#fff"/>
+<rect x="30" y="30" width="1860" height="60" fill="#f3f4f6" stroke="#111" stroke-width="1.5"/><text x="960.0" y="64.9" font-size="14" text-anchor="middle" fill="#111" font-weight="bold">Khách hàng</text>
+<rect x="30" y="130" width="1860" height="560" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<g transform="rotate(-90 45 410.0)"><text x="45" y="414.6" font-size="13" text-anchor="middle" fill="#111" font-weight="bold">Doanh nghiệp</text></g>
+<rect x="60" y="130" width="1830" height="336" fill="none" stroke="#111"/><rect x="60" y="130" width="30" height="336" fill="#eef2ff" stroke="#111"/>
+<g transform="rotate(-90 75 298.0)"><text x="75" y="302.2" font-size="12" text-anchor="middle" fill="#111">Bán hàng</text></g>
+<rect x="60" y="466" width="1830" height="112" fill="none" stroke="#111"/><rect x="60" y="466" width="30" height="112" fill="#eef2ff" stroke="#111"/>
+<g transform="rotate(-90 75 522.0)"><text x="75" y="526.2" font-size="12" text-anchor="middle" fill="#111">Kho</text></g>
+<rect x="60" y="578" width="1830" height="112" fill="none" stroke="#111"/><rect x="60" y="578" width="30" height="112" fill="#eef2ff" stroke="#111"/>
+<g transform="rotate(-90 75 634.0)"><text x="75" y="638.2" font-size="12" text-anchor="middle" fill="#111">Kế toán</text></g>
+<polyline points="183.0,186.0 257.0,186.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="373.0,186.0 440.0,186.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="490.0,186.0 1040.0,186.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="465.0,211.0 465.0,298.0 557.0,298.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="673.0,298.0 740.0,298.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="790.0,298.0 897.0,298.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="765.0,323.0 765.0,410.0 897.0,410.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="933.0,298.0 1065.0,298.0 1065.0,211.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="933.0,410.0 1047.0,410.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="1090.0,186.0 1215.0,186.0 1215.0,487.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="1273.0,522.0 1365.0,522.0 1365.0,599.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="1423.0,634.0 1497.0,634.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="1533.0,634.0 1607.0,634.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<polyline points="1723.0,634.0 1797.0,634.0" fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="165.0" cy="186.0" r="18" fill="#fff" stroke="#111" stroke-width="1.5"/><rect x="156.0" y="180.0" width="18" height="12" fill="#fff" stroke="#111"/><path d="M156.0,180.0 L165.0,187.0 L174.0,180.0" fill="none" stroke="#111"/>
+<text x="165.0" y="218.0" font-size="11" text-anchor="middle" fill="#111">Nhận đơn hàng</text>
+<rect x="257.0" y="151.0" width="116" height="70" rx="10" fill="#fff" stroke="#111" stroke-width="1.6"/><circle cx="270.0" cy="164.0" r="6" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="2.6 2.1"/><circle cx="270.0" cy="164.0" r="4" fill="#fff" stroke="#111"/><text x="315.0" y="189.0" font-size="12" text-anchor="middle" fill="#111">Kiểm tra tín dụng</text><text x="315.0" y="203.4" font-size="12" text-anchor="middle" fill="#111">và tồn</text>
+<path d="M465.0,161.0 L490.0,186.0 L465.0,211.0 L440.0,186.0 z" fill="#fff" stroke="#111" stroke-width="1.6"/><path d="M457.0,178.0 l16,16 M473.0,178.0 l-16,16" stroke="#111" stroke-width="3"/>
+<text x="465.0" y="154.0" font-size="11" text-anchor="middle" fill="#111">Đáp ứng được?</text>
+<rect x="557.0" y="263.0" width="116" height="70" rx="10" fill="#fff" stroke="#111" stroke-width="1.6"/><rect x="563.0" y="269.0" width="18" height="12" fill="#111" stroke="#111"/><path d="M563.0,269.0 L572.0,276.0 L581.0,269.0" fill="none" stroke="#fff"/><text x="615.0" y="301.0" font-size="12" text-anchor="middle" fill="#111">Đề xuất ngày</text><text x="615.0" y="315.4" font-size="12" text-anchor="middle" fill="#111">giao, đặt cọc</text>
+<path d="M765.0,273.0 L790.0,298.0 L765.0,323.0 L740.0,298.0 z" fill="#fff" stroke="#111" stroke-width="1.6"/><circle cx="765.0" cy="298.0" r="13" fill="none" stroke="#111"/><circle cx="765.0" cy="298.0" r="10.5" fill="none" stroke="#111"/><path d="M765.0,291.5 l6.2,4.5 l-2.4,7.2 h-7.6 l-2.4,-7.2 z" fill="none" stroke="#111"/>
+<circle cx="915.0" cy="298.0" r="18" fill="#fff" stroke="#111" stroke-width="1.5"/><circle cx="915.0" cy="298.0" r="14.5" fill="none" stroke="#111"/><rect x="906.0" y="292.0" width="18" height="12" fill="#fff" stroke="#111"/><path d="M906.0,292.0 L915.0,299.0 L924.0,292.0" fill="none" stroke="#111"/>
+<text x="915.0" y="330.0" font-size="11" text-anchor="middle" fill="#111">Khách đồng ý</text>
+<circle cx="915.0" cy="410.0" r="18" fill="#fff" stroke="#111" stroke-width="1.5"/><circle cx="915.0" cy="410.0" r="14.5" fill="none" stroke="#111"/><circle cx="915.0" cy="410.0" r="10" fill="#fff" stroke="#111"/><path d="M915.0,403.0 V410.0 H921.0" fill="none" stroke="#111"/>
+<text x="915.0" y="442.0" font-size="11" text-anchor="middle" fill="#111">Sau 3 ngày</text>
+<circle cx="1065.0" cy="410.0" r="18" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="1065.0" y="442.0" font-size="11" text-anchor="middle" fill="#111">Hủy đơn</text>
+<path d="M1065.0,161.0 L1090.0,186.0 L1065.0,211.0 L1040.0,186.0 z" fill="#fff" stroke="#111" stroke-width="1.6"/><path d="M1057.0,178.0 l16,16 M1073.0,178.0 l-16,16" stroke="#111" stroke-width="3"/>
+<rect x="1157.0" y="487.0" width="116" height="70" rx="10" fill="#fff" stroke="#111" stroke-width="1.6"/><circle cx="1170.0" cy="496.0" r="4" fill="none" stroke="#111"/><path d="M1163.0,508.0 q7,-13 14,0 z" fill="none" stroke="#111"/><text x="1215.0" y="532.2" font-size="12" text-anchor="middle" fill="#111">Soạn và giao hàng</text>
+<rect x="1307.0" y="599.0" width="116" height="70" rx="10" fill="#fff" stroke="#111" stroke-width="1.6"/><rect x="1313.0" y="605.0" width="18" height="12" fill="#111" stroke="#111"/><path d="M1313.0,605.0 L1322.0,612.0 L1331.0,605.0" fill="none" stroke="#fff"/><text x="1365.0" y="644.2" font-size="12" text-anchor="middle" fill="#111">Lập, gửi hóa đơn</text>
+<circle cx="1515.0" cy="634.0" r="18" fill="#fff" stroke="#111" stroke-width="1.5"/><circle cx="1515.0" cy="634.0" r="14.5" fill="none" stroke="#111"/><rect x="1506.0" y="628.0" width="18" height="12" fill="#fff" stroke="#111"/><path d="M1506.0,628.0 L1515.0,635.0 L1524.0,628.0" fill="none" stroke="#111"/>
+<text x="1515.0" y="666.0" font-size="11" text-anchor="middle" fill="#111">Nhận tiền</text>
+<rect x="1607.0" y="599.0" width="116" height="70" rx="10" fill="#fff" stroke="#111" stroke-width="1.6"/><circle cx="1620.0" cy="608.0" r="4" fill="none" stroke="#111"/><path d="M1613.0,620.0 q7,-13 14,0 z" fill="none" stroke="#111"/><text x="1665.0" y="644.2" font-size="12" text-anchor="middle" fill="#111">Ghi giảm công nợ</text>
+<circle cx="1815.0" cy="634.0" r="18" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="1815.0" y="666.0" font-size="11" text-anchor="middle" fill="#111">Đã thu tiền</text>
+<polyline points="165.0,90 165.0,168.0" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#o)"/>
+<text x="171.0" y="111.8" font-size="11" text-anchor="start" fill="#111">Đơn hàng</text>
+<polyline points="615.0,263.0 615.0,90" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#o)"/>
+<text x="621.0" y="111.8" font-size="11" text-anchor="start" fill="#111">Đề xuất</text>
+<polyline points="915.0,90 915.0,280.0" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#o)"/>
+<text x="921.0" y="111.8" font-size="11" text-anchor="start" fill="#111">Đồng ý</text>
+<polyline points="1251.0,487.0 1251.0,90" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#o)"/>
+<text x="1257.0" y="111.8" font-size="11" text-anchor="start" fill="#111">Hàng</text>
+<polyline points="1401.0,599.0 1401.0,90" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#o)"/>
+<text x="1407.0" y="111.8" font-size="11" text-anchor="start" fill="#111">Hóa đơn</text>
+<polyline points="1515.0,90 1515.0,616.0" fill="none" stroke="#111" stroke-width="1.3" stroke-dasharray="7 5" marker-start="url(#c)" marker-end="url(#o)"/>
+<text x="1521.0" y="111.8" font-size="11" text-anchor="start" fill="#111">Tiền</text>
+<text x="494.0" y="180.0" font-size="11" text-anchor="start" fill="#1d4ed8">Có</text>
+<text x="470.0" y="226.0" font-size="11" text-anchor="start" fill="#1d4ed8">Không</text>
+</svg>
