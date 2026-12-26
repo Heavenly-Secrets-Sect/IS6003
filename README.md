@@ -30,6 +30,7 @@ Repo dùng để học và lưu tài liệu môn này.
 | [`notes/gaps.md`](notes/gaps.md) | Các phần còn thiếu, mức ưu tiên và cách hoàn thành |
 | [`tools/mini_bpms.py`](tools/mini_bpms.py) | Engine BPMN thu nhỏ để học, chạy trực tiếp sơ đồ trong `diagrams/` |
 | [`tools/mini_sim.py`](tools/mini_sim.py) | Mô phỏng quy trình thu nhỏ, so sánh các kịch bản |
+| [`report/sec-1/`](report/sec-1) | Sơ đồ BPMN cho report buổi 1: bản đầu và version 2 (swimlane); version 2 sinh từ `tools/bpmn_two_pools.py` |
 | [`diagrams/`](diagrams) | File `.bpmn` sửa được và ảnh `.svg`, sinh từ `tools/bpmn_gen.py` |
 
 Bắt đầu từ lộ trình 09, rồi đọc theo thứ tự 01 → 06; đọc 10–18 cùng với 03 và 04. Các tài liệu 02–06, 10 và 16 có câu hỏi tự ôn ở cuối.
