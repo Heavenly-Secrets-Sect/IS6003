@@ -197,6 +197,8 @@ Cổng OR được viết thành các `IF` độc lập chạy song song, thay c
 
 Mô phỏng là cho máy chạy **rất nhiều lần** quy trình giả định, rồi thống kê thời gian, chi phí, mức bận và điểm nghẽn. Dùng khi công thức ở [13, mục 4.3–4.4](13-bpm.md#43-phân-tích-luồng) không đủ, thường là khi nhiều việc tranh nhau một nhóm người.
 
+Ví dụ chạy được với năm kịch bản, cách kiểm mô hình và lỗi thường gặp ở [18, phần A](18-mo-phong-bpmn-va-bpel.md#a-mô-phỏng-bpmn).
+
 ### 6.1. Trả lời được câu hỏi gì
 
 - Một lần chạy tốn trung bình bao nhiêu? Chi phí nằm ở vai trò nào?
@@ -252,7 +254,7 @@ Công thức, với *s* là thời gian xử lý và *ρ* là mức bận mỗi 
 | Công cụ | Ghi chú |
 |---|---|
 | **SAP Signavio** | Slide 40 giới thiệu; chạy một hoặc nhiều trường hợp trên sơ đồ BPMN |
-| **BPSimulator** | Ảnh ở slide 43; chạy trên trình duyệt, ký hiệu riêng chứ không phải BPMN chuẩn |
+| **BPSimulator** | Ảnh ở slide 43; chạy trên trình duyệt; ảnh trong slide dùng ký hiệu kiểu eEPC, không phải BPMN |
 | **BIMP** | Dumas khuyên người mới bắt đầu dùng; nhận file BPMN |
 
 Ba công cụ này **chưa được chạy thử** khi soạn tài liệu; hãy kiểm tra điều kiện sử dụng hiện tại trước khi chọn cho bài tập.
@@ -263,7 +265,7 @@ Một số chỗ trong slide theo BPMN đời đầu hoặc viết gọn. So v�
 
 | Slide | Trong slide | Hiểu theo BPMN 2.0 |
 |---|---|---|
-| 4, 25 | Bên dưới BPMN là BPEL / BPML | BPMN 2.0 có ngữ nghĩa thực thi và định dạng XML riêng. Ánh xạ sang BPEL chỉ áp dụng được cho một phần sơ đồ |
+| 4, 25 | Bên dưới BPMN là BPEL / BPML | BPMN 2.0 có ngữ nghĩa thực thi và định dạng XML riêng. Ánh xạ sang BPEL chỉ áp dụng được cho một phần sơ đồ, xem [18, phần B](18-mo-phong-bpmn-va-bpel.md#b-bpel) |
 | 15 | OR gộp chờ hoàn thành **tất cả** nhánh | Chỉ chờ các nhánh **đã được kích hoạt** |
 | 20 | Kết thúc thông điệp: xảy ra khi **nhận** thông điệp | Quy trình **gửi** thông điệp khi kết thúc |
 | 21–22 | Có sự kiện liên kết bắt đầu và kết thúc | Liên kết chỉ còn ở dạng sự kiện giữa |
